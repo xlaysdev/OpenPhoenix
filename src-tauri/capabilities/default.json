@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Main window: events and notifications only. Network, files, dialogs and links go through Rust commands.",
+  "windows": ["main"],
+  "permissions": ["core:default", "notification:default"]
+}
